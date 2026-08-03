@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mortlake — live train departures</title>
+<title>Day Return — live train departures</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -20,36 +20,45 @@
 </head>
 <body>
 
-<h1>Mortlake</h1>
-<p class="tagline">Live train departures for the South Western Railway run between
-Mortlake, Richmond, Vauxhall and Waterloo.</p>
+<h1>Day Return</h1>
+<p class="tagline">Live train departures between your two stations, anywhere on
+the UK National Rail network.</p>
 
-<p>Mortlake shows the next trains from the station you are standing at, in the
-direction you are actually going. It picks the station from your location, shows
-live status straight from National Rail's Darwin feed — delays, cancellations,
-platform numbers — and tells you when each train reaches the other end.</p>
+<p>Day Return shows the next trains from the station you are standing at, in the
+direction you are actually going. You pick your stations once — one end where you
+live, one end where you work — and after that it is one glance: the next train,
+the delay, the platform, and when you get to the other end. Status comes straight
+from National Rail's Darwin feed.</p>
 
 <h2>What it does</h2>
 <ul>
-  <li>Picks the nearest of the four supported stations automatically, or lets you switch by hand.</li>
+  <li>Pick your own stations, up to three at each end of the commute.</li>
+  <li>Opens at whichever of your stations you are nearest, pointed the right way.</li>
   <li>Live departure times with delays and cancellations, refreshed every 45 seconds.</li>
   <li>A countdown to the next train, and the arrival time at your destination.</li>
-  <li>Walking distance to the nearby home-side stations when you're in the area.</li>
+  <li>Walking distance to each station at your end when more than one is in range.</li>
 </ul>
 
 <h2>Support</h2>
-<p>Questions, bugs, or a station you'd like added: email
+<p>Questions, bugs, or a station that looks wrong: email
 <a href="mailto:s@samat.me">s@samat.me</a>. I read everything and usually reply
 within a couple of days.</p>
 
 <h2>Privacy</h2>
-<p>Mortlake has no accounts, no analytics and no tracking. See the
+<p>Day Return has no accounts, no analytics and no tracking. See the
 <a href="privacy.html">privacy policy</a>.</p>
 
-<h2>Data source</h2>
+<h2>Data sources</h2>
 <p>Departure data comes from the National Rail Darwin Live Departure Board web
-service. Mortlake is an independent app and is not affiliated with, endorsed by
-or operated by National Rail, Rail Delivery Group or South Western Railway.</p>
+service, accessed through the Rail Data Marketplace. Day Return is an independent
+app and is not affiliated with, endorsed by or operated by National Rail, Rail
+Delivery Group or any train operator.</p>
+
+<p>The bundled station catalogue is published as
+<a href="stations.json">stations.json</a> with its generator
+<a href="build_stations.py">build_stations.py</a>, derived from
+davwheat/uk-railway-stations and Trainline EU's dataset under the Open Database
+License — see <a href="DATA-LICENCE.md">DATA-LICENCE.md</a>.</p>
 
 <footer>
   Made by <a href="https://samat.me">Samat Galimov</a>.
